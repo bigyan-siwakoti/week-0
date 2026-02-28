@@ -1,0 +1,73 @@
+/* 1. Basic Reset to ensure it looks the same on all browsers */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Global Styling for the whole page */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+/* 3. The Top Header */
+header {
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 2rem 0;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* 4. Center the main content so it's easy to read */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 5. Style each section like a card */
+section {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* 6. Accordion Button Styles (Prep for our JavaScript) */
+.accordion-header {
+  background-color: #ecf0f1;
+  color: #2c3e50;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.accordion-header:hover {
+  background-color: #bdc3c7; /* Darkens slightly when you hover over it */
+}
+
+.accordion-content {
+  padding: 15px;
+  display: none; /* We hide the text by default so JS can reveal it later */
+}
+
+/* 7. Footer Styling */
+footer {
+  max-width: 800px;
+  margin: 40px auto 20px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+footer a {
+  color: #3498db;
+  text-decoration: none;
+}
